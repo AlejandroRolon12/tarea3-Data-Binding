@@ -1,0 +1,13 @@
+DOCUMENTACIÓN DEL PROYECTO
+
+Nombre del grupo: Viajeros-X
+Nombre de la app: CosteDeViaje
+Autor: Alejandro Ramon Rolon Vazquez
+
+Funcionamiento:
+La App pide distancia en km, consumo medio en L/100km y precio del combustible en €/L.
+Al pulsar 'Calcular' muestra los litros estimados y el coste total.
+
+Capturas: ver carpeta screenshots/
+Comentarios en el código: MainActivity.java contiene explicaciones de cada parte.
+

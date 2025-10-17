@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">CosteDeViaje</string>
+    <string name="app_title">Calculadora de coste de viaje</string>
+    <string name="hint_distancia">Distancia (km)</string>
+    <string name="hint_consumo">Consumo medio (L/100km)</string>
+    <string name="hint_precio">Precio combustible (€/L)</string>
+    <string name="btn_calcular">Calcular</string>
+    <string name="result_default">Introduce los datos y pulsa Calcular</string>
+    <string name="resultado_formato">Litros: %1$s L\nCoste estimado: %2$s €</string>
+    <string name="msg_campos_vacios">Por favor, rellena todos los campos.</string>
+    <string name="msg_error_numero">Error: introduce números válidos.</string>
+    <string name="img_desc">Imagen representativa</string>
+    <string name="author">Alejandro Ramon Rolon Vazquez</string>
+    <string name="grupo">Viajeros-X</string>
+</resources>

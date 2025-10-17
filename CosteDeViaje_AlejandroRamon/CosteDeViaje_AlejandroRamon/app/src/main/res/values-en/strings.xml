@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">TripCost</string>
+    <string name="app_title">Trip cost calculator</string>
+    <string name="hint_distancia">Distance (km)</string>
+    <string name="hint_consumo">Average consumption (L/100km)</string>
+    <string name="hint_precio">Fuel price (€/L)</string>
+    <string name="btn_calcular">Calculate</string>
+    <string name="result_default">Enter the data and press Calculate</string>
+    <string name="resultado_formato">Liters: %1$s L\nEstimated cost: %2$s €</string>
+    <string name="msg_campos_vacios">Please fill all fields.</string>
+    <string name="msg_error_numero">Error: enter valid numbers.</string>
+    <string name="img_desc">Representative image</string>
+    <string name="author">Alejandro Ramon Rolon Vazquez</string>
+    <string name="grupo">Travelers-X</string>
+</resources>
